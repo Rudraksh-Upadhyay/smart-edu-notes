@@ -134,7 +134,7 @@ export const AskAIAboutNotesActiono = async (
 
 
     try{
-        const model = ai.getGenerativeModel({model: "gemini-2.5-pro"});
+        const model = ai.getGenerativeModel({model: "gemini-2.5-flash"});
         const history = buildGeminiHistory(systemPrompt, newQuestions, responses);
         const chat = model.startChat({ history });
         const result = await chat.sendMessage(
