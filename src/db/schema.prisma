@@ -1,6 +1,9 @@
 generator client {
   provider = "prisma-client-js"
 //   output   = "../app/generated/prisma"
+// "native" makes it work on your local machine
+  // "rhel-openssl-1.0.x" makes it work on Vercel (Linux)
+  binaryTargets = ["native", "rhel-openssl-1.0.x"]
 }
 
 datasource db {
