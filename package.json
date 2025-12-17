@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev --turbopack",
-    "build": "npx prisma generate && next build --no-lint",
+    "build": "npx prisma generate && next build",
     "start": "next start",
     "lint": "next lint",
     "migrate": "npx dotenv -e .env.local -- npx prisma generate && npx dotenv -e .env.local -- npx prisma migrate dev --schema=src/db/schema.prisma"
@@ -29,10 +29,10 @@
     "clsx": "^2.1.1",
     "fuse.js": "^7.1.0",
     "lucide-react": "^0.544.0",
-    "next": "15.5.3",
+    "next": "^16.0.10",
     "next-themes": "^0.4.6",
-    "react": "19.1.0",
-    "react-dom": "19.1.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
     "sonner": "^2.0.7",
     "tailwind-merge": "^3.3.1",
     "uuid": "^13.0.0"
